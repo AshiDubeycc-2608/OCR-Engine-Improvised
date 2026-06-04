@@ -1,0 +1,116 @@
+{
+  "records": [
+    {
+      "FileName": null,
+      "DataType": null,
+      "DataCategories": null,
+      "date_period": {
+        "value": null,
+        "unit": null
+      },
+
+      "quantity_consumption_withdrawal": {
+        "quantity": {
+          "value": null,
+          "unit": null
+        },
+
+        "consumption": {
+          "value": null,
+          "unit": null
+        },
+
+        "withdrawal": {
+          "value": null,
+          "unit": null
+        }
+      },
+
+      "gcv": {
+        "value": null,
+        "unit": null
+      },
+
+      "ash_content": {
+        "value": null,
+        "unit": null
+      },
+
+      "moisture_content": {
+        "value": null,
+        "unit": null
+      },
+
+      "units": {
+        "value": null,
+        "unit": null
+      },
+
+      "contract_demand": {
+        "value": null,
+        "unit": null
+      },
+
+      "supply_voltage": {
+        "value": null,
+        "unit": null
+      },
+
+      "power_factor_pf": {
+        "value": null,
+        "unit": null
+      },
+
+      "other": {
+        "invoice_number": null,
+
+        "account_number": null,
+
+        "billing_period": {
+          "from": null,
+          "to": null
+        },
+
+        "customer_name": null,
+
+        "supplier_name": null,
+
+        "gstin": null,
+
+        "pan": null,
+
+        "total_amount": {
+          "value": null,
+          "unit": null
+        },
+
+        "due_date": null,
+
+        "transaction_type": null,
+
+        "bank_name": null,
+
+        "transaction_amount": {
+          "value": null,
+          "unit": null
+        },
+
+        "credit_debit_entries": [],
+
+        "daily_consumption_table": [],
+
+        "shift": null,
+
+        "plant_name": null,
+
+        "operator_name": null,
+
+        "remarks": null,
+
+        "additional_notes": null,
+
+        "raw_extracted_fields": {}
+      }
+    }
+  ]
+}

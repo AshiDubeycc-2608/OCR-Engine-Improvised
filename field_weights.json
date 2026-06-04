@@ -1,0 +1,12 @@
+{
+  "default_weight": 1,
+  "fields": {
+    "records.0.other.invoice_number": 3,
+    "records.0.gcv.value": 3,
+    "records.0.other.gstin": 3,
+    "records.0.other.account_number": 2,
+    "records.0.other.customer_name": 2,
+    "records.0.other.supplier_name": 2,
+    "records.0.date_period.value": 2
+  }
+}

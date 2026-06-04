@@ -1,0 +1,106 @@
+# =========================================================
+# CORE IMAGE PROCESSING
+# =========================================================
+
+# import cv2
+opencv-python>=4.8.1.78
+
+# import numpy
+numpy>=1.26.4
+
+# from PIL import Image
+Pillow>=10.1.0
+
+# =========================================================
+# PDF PROCESSING
+# =========================================================
+
+# import fitz
+PyMuPDF>=1.23.8
+
+# import pdfplumber
+pdfplumber>=0.10.3
+
+# import pdf2image
+pdf2image>=1.17.0
+
+# =========================================================
+# OCR ENGINES
+# =========================================================
+
+# import paddleocr
+paddleocr>=2.7.3
+
+# PaddleOCR backend
+paddlepaddle>=2.6.1
+
+# import easyocr
+easyocr>=1.7.1
+
+# Florence-2 (set OCR_ENGINE=florence in .env)
+# transformers>=4.40.0
+# accelerate>=0.27.0
+# timm>=0.9.16
+# einops>=0.7.0
+
+# =========================================================
+# TORCH BACKEND
+# =========================================================
+
+# import torch
+torch>=2.2.2
+
+# import torchvision
+torchvision>=0.17.2
+
+# import torchaudio
+torchaudio>=2.2.2
+
+# =========================================================
+# SCIENTIFIC & IMAGE UTILITIES
+# =========================================================
+
+# import skimage
+scikit-image>=0.22.0
+
+# import scipy
+scipy>=1.12.0
+
+# =========================================================
+# VISUALIZATION & DEBUGGING
+# =========================================================
+
+# import matplotlib
+matplotlib>=3.8.3
+
+# =========================================================
+# API BACKEND
+# =========================================================
+
+# import fastapi
+fastapi>=0.110.0
+
+# import uvicorn
+uvicorn>=0.29.0
+
+# file upload handling
+python-multipart>=0.0.9
+
+# Gemini mapping integration
+google-genai>=0.1.0
+python-dotenv>=1.0.1
+
+# =========================================================
+# UTILITIES
+# =========================================================
+
+# progress bars
+tqdm>=4.66.2
+
+# dataframe/logging
+pandas>=2.2.1
+
+
+python-multipart
+uvicorn
+fastapi
